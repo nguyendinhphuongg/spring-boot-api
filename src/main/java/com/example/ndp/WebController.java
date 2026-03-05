@@ -20,7 +20,7 @@ public class WebController {
     public String home(Model model) {
 
         List<Student> students = studentRepository.findAll();
-        model.addAttribute("students", students);
+        model.addAttribute("students", students); 
 
         return "index";
     }
